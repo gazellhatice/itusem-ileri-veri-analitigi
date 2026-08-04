@@ -18,6 +18,14 @@ Amasya iline ait 3 ilçenin (Hamamözü, Gümüşhacıköy, Göynücek) elektrik
 Kaynak dosya: `data/elektrik_veri.xlsx`  
 Hızlı tekrar çalıştırma için parquet önbellek: `data/parquet/` (notebook’lar varsa buradan okur).
 
+### Veri dosyası neden GitHub’da yok?
+
+`elektrik_veri.xlsx` yaklaşık **136 MB** boyutundadır. GitHub’un tek dosya limiti **100 MB** olduğu için bu dosya repository’ye yüklenememektedir (`GH001: Large files detected`).
+
+- Analiz notebook’ları, çıktılar (`outputs/figures`) ve kodlar repo’da mevcuttur.
+- Ham veri dosyası yerelde `data/elektrik_veri.xlsx` yoluna konularak notebook’lar çalıştırılabilir.
+- İstenirse veri ayrıca (Google Drive / eğitmen kanalı vb.) paylaşılabilir.
+
 ## Kurulum
 
 Anaconda önerilir (bu ortamda test edildi):
