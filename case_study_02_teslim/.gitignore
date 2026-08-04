@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# Büyük ham veri (gerekirse Git LFS kullanın)
+# data/elektrik_veri.xlsx
+# data/parquet/
