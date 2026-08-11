@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"/><title>Case Study 3 — Teslim</title>
+<style>
+:root {
+  --bg:#f4f6f8; --card:#ffffff; --ink:#1f2933; --muted:#52606d;
+  --accent:#0f4c5c; --accent2:#e36414; --line:#d9e2ec; --ok:#2f9e44; --bad:#c92a2a;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(180deg, #eef3f7 0%, #f7fafc 40%, #eef2f5 100%);
+  color: var(--ink);
+}
+.top {
+  background: linear-gradient(120deg, #0f4c5c, #1b6b7a 55%, #e36414);
+  color:#fff; padding:18px 28px; display:flex; justify-content:space-between; align-items:center;
+  box-shadow: 0 8px 24px rgba(15,76,92,.25);
+}
+.top h1 { margin:0; font-size:22px; font-weight:700; letter-spacing:.2px; }
+.top .sub { opacity:.9; font-size:13px; margin-top:4px; }
+.nav { display:flex; gap:8px; flex-wrap:wrap; }
+.nav a {
+  color:#fff; text-decoration:none; background:rgba(255,255,255,.14);
+  padding:8px 12px; border-radius:8px; font-size:13px; border:1px solid rgba(255,255,255,.2);
+}
+.nav a.active, .nav a:hover { background:rgba(255,255,255,.28); }
+.wrap { padding:20px 24px 40px; max-width:1400px; margin:0 auto; }
+.kpis { display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; margin-bottom:16px; }
+.kpi {
+  background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px;
+  box-shadow: 0 6px 18px rgba(31,41,51,.05);
+}
+.kpi .label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.6px; }
+.kpi .value { font-size:26px; font-weight:700; margin-top:6px; color:var(--accent); }
+.kpi .hint { font-size:12px; color:var(--muted); margin-top:4px; }
+.grid { display:grid; grid-template-columns: 1.2fr 1fr; gap:14px; }
+.grid3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:14px; }
+.card {
+  background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 10px 4px;
+  box-shadow: 0 6px 18px rgba(31,41,51,.05); min-height:360px;
+}
+.card h3 { margin:6px 12px 0; font-size:14px; color:var(--accent); }
+.note {
+  margin-top:16px; background:#fff8f1; border:1px solid #ffd8a8; border-radius:12px; padding:14px 16px;
+  color:#703b09; font-size:13px; line-height:1.5;
+}
+table.strat {
+  width:100%; border-collapse:collapse; font-size:12px; background:#fff; border-radius:12px; overflow:hidden;
+  border:1px solid var(--line);
+}
+table.strat th, table.strat td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+table.strat th { background:#0f4c5c; color:#fff; position:sticky; top:0; }
+table.strat tr:nth-child(even) td { background:#f8fafc; }
+.footer { margin-top:18px; color:var(--muted); font-size:12px; text-align:center; }
+@media (max-width: 1000px) {
+  .kpis, .grid, .grid3 { grid-template-columns: 1fr; }
+}
+</style></head><body>
+<div class="top"><div><h1>Case Study 3 — Teslime Hazır Paket</h1>
+<div class="sub">4 dashboard · temiz veri · strateji raporu</div></div></div>
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><div class="label">Toplam Ciro</div><div class="value">$374.82M</div></div>
+    <div class="kpi"><div class="label">Kayıt</div><div class="value">40,434</div></div>
+    <div class="kpi"><div class="label">Bölge</div><div class="value">16</div></div>
+    <div class="kpi"><div class="label">Yıllar</div><div class="value">2023–2025</div></div>
+  </div>
+  <div class="grid">
+    <div class="card" style="padding:20px">
+      <h3>Dashboardlar</h3>
+      <p style="padding:0 12px; line-height:1.8">
+        <a href="01_Yonetim_Dashboard.html">1. Yönetim Dashboard</a><br/>
+        <a href="02_Musteri_Segmentasyonu.html">2. Müşteri Segmentasyonu</a><br/>
+        <a href="03_Bolge_Satis_Hedef_Stratejileri.html"><b>3. Bölge Satış Hedef Stratejileri</b></a><br/>
+        <a href="04_Urun_Optimizasyon.html">4. Ürün Optimizasyon</a>
+      </p>
+    </div>
+    <div class="card" style="padding:20px">
+      <h3>Nasıl açılır?</h3>
+      <p style="padding:0 12px; color:#52606d; line-height:1.6">
+        <code>index.html</code> dosyasını tarayıcıda aç.<br/>
+        Tüm grafikler etkileşimlidir (filtre için hover/legend).<br/>
+        Veri: <code>../03_Veri/Model_Hazir_Veri.xlsx</code>
+      </p>
+    </div>
+  </div>
+</div></body></html>
